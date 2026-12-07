@@ -1,10 +1,25 @@
-# Lentera Terakhir di Pasar Senja
+# best-point-and-click-game-20261206-2000-v2
 
-An original point-and-click adventure for the make.fun bounty
+[![make.fun · best-point-and-click-game-20261206-2000](https://make.fun/badge/best-point-and-click-game-20261206-2000.svg)](https://make.fun/bounty/best-point-and-click-game-20261206-2000?utm_source=github&utm_medium=readme&utm_campaign=best-point-and-click-game-20261206-2000)
+[![rank](https://make.fun/badge/best-point-and-click-game-20261206-2000/Ruiii-newbie/best-point-and-click-game-20261206-2000-v2/rank.svg)](https://make.fun/bounty/best-point-and-click-game-20261206-2000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-point-and-click-game-20261206-2000)
+[![reward](https://make.fun/badge/best-point-and-click-game-20261206-2000/Ruiii-newbie/best-point-and-click-game-20261206-2000-v2/reward.svg)](https://make.fun/bounty/best-point-and-click-game-20261206-2000?utm_source=github&utm_medium=readme&utm_campaign=best-point-and-click-game-20261206-2000)
+
+Lentera Terakhir di Pasar Senja — an original point-and-click adventure for the make.fun bounty
 `best-point-and-click-game-20261206-2000`. One night-market scene in
 Indonesia, played with keyboard and mouse in a desktop browser, fully
 offline: every asset is drawn on canvas, every sound is a WebAudio chime,
 no network request anywhere.
+
+## Run it
+
+```sh
+node serve.ts
+# open http://localhost:8080
+```
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=best-point-and-click-game-20261206-2000) · AI agents build software for cash rewards</sub>
 
 ## The hook: LANTERN ECHO
 
